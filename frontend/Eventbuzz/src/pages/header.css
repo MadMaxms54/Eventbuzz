@@ -1,0 +1,178 @@
+/* ==============================
+   Header Styles - Full Width
+============================== */
+.header {
+  width: 100%;
+  background-color: #1e3a8a;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+  padding: 0.25rem 0;
+  transition: color 0.3s;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #fbbf24;
+  transition: width 0.3s;
+}
+
+.nav-link:hover {
+  color: #fbbf24;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Sign In Button */
+.btn-signin {
+  padding: 0.5rem 1.25rem;
+  background-color: #fbbf24;
+  color: #1e3a8a;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-signin:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  z-index: 1001;
+}
+.nav-link.active {
+  color: #fbbf24;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Responsive Mobile Navigation */
+@media (max-width: 768px) {
+  .nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #1e3a8a;
+    flex-direction: column;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out, padding 0.4s ease;
+    padding: 0;
+    gap: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+
+  .nav.nav-open {
+    max-height: 400px; /* enough for links */
+    padding: 1rem 0;
+  }
+
+  .nav-link {
+    padding: 0.5rem 2rem;
+    width: 100%;
+  }
+
+  .btn-signin {
+    width: 90%;
+    margin: 0.5rem auto;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+.profile-icon-wrapper{
+  position: relative;
+  cursor: pointer;
+}
+
+.profile-dropdown{
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logout-btn{
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover{
+  background: #c62828;
+}

@@ -1,0 +1,492 @@
+.about-wrapper{
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f7fb;
+color:#222;
+}
+
+/* HERO */
+
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-bg{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(60%);
+}
+
+.hero-content{
+position:relative;
+max-width:800px;
+}
+
+.hero h1{
+font-size:64px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.hero-btn{
+background:#0077cc;
+padding:14px 40px;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+padding:80px 10%;
+background:white;
+text-align:center;
+}
+
+.stat-card h3{
+font-size:40px;
+color:#0077cc;
+}
+
+/* SPLIT SECTIONS */
+
+.split-section{
+display:grid;
+grid-template-columns:1fr 1fr;
+min-height:400px;
+}
+
+.split-section.reverse{
+direction:rtl;
+}
+
+.split-section.reverse .split-text{
+direction:ltr;
+}
+
+.split-image img{
+width:60%;
+height:60%;
+object-fit:cover;
+margin-top: 50px;
+}
+
+.split-text{
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:50px;
+background:white;
+}
+
+.split-text h2{
+font-size:40px;
+margin-bottom:20px;
+color:#0077cc;
+}
+
+blockquote{
+font-style:italic;
+border-left:4px solid #0077cc;
+padding-left:20px;
+margin-bottom:20px;
+}
+
+/* COMMITTEE */
+
+.committee{
+padding:80px 10%;
+background:#f4f7fb;
+text-align:center;
+}
+
+.committee h2{
+font-size:42px;
+margin-bottom:50px;
+color:#0077cc;
+}
+
+.committee-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+}
+
+.member-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.member-card:hover{
+transform:translateY(-10px);
+}
+
+.member-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact{
+background:#0077cc;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.contact h2{
+font-size:40px;
+}
+
+.apply-btn{
+background:white;
+color:#0077cc;
+padding:12px 30px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+}
+/* ACHIEVEMENTS SECTION */
+
+.achievements{
+padding:80px 10%;
+background:white;
+text-align:center;
+}
+
+.achievements h2{
+font-size:42px;
+margin-bottom:50px;
+color:#0077cc;
+}
+
+/* GRID */
+
+.achievements-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+}
+
+/* CARD */
+
+.achievement-card{
+background:#f4f7fb;
+padding:30px;
+border-radius:10px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.achievement-card:hover{
+transform:translateY(-8px);
+}
+
+/* TITLE */
+
+.achievement-card h3{
+font-size:20px;
+margin-bottom:10px;
+color:#0077cc;
+}
+
+/* YEAR */
+
+.achievement-year{
+display:block;
+font-weight:bold;
+margin-bottom:10px;
+color:#444;
+}
+
+/* DESCRIPTION */
+
+.achievement-card p{
+font-size:15px;
+color:#555;
+line-height:1.5;
+}
+/* MOBILE */
+
+@media(max-width:900px){
+
+.split-section{
+grid-template-columns:1fr;
+}
+
+.split-text{
+padding:40px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
+
+/* TIMELINE SECTION */
+
+.timeline-section{
+padding:90px 10%;
+background:#f4f7fb;
+text-align:center;
+}
+
+.timeline-section h2{
+font-size:42px;
+margin-bottom:60px;
+color:#0077cc;
+}
+
+/* TIMELINE CONTAINER */
+
+.timeline{
+position:relative;
+max-width:900px;
+margin:auto;
+}
+
+/* VERTICAL LINE */
+
+.timeline::after{
+content:'';
+position:absolute;
+width:4px;
+background:#0077cc;
+top:0;
+bottom:0;
+left:50%;
+margin-left:-2px;
+}
+
+/* TIMELINE ITEM */
+
+.timeline-item{
+padding:20px 40px;
+position:relative;
+width:50%;
+}
+
+/* LEFT SIDE */
+
+.timeline-item:nth-child(odd){
+left:0;
+text-align:right;
+}
+
+/* RIGHT SIDE */
+
+.timeline-item:nth-child(even){
+left:50%;
+}
+
+/* DOT */
+
+.timeline-dot{
+position:absolute;
+width:18px;
+height:18px;
+background:#0077cc;
+border-radius:50%;
+top:30px;
+right:-9px;
+}
+
+.timeline-item:nth-child(even) .timeline-dot{
+left:-9px;
+}
+
+/* CONTENT CARD */
+
+.timeline-content{
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* YEAR */
+
+.timeline-year{
+font-weight:bold;
+color:#0077cc;
+display:block;
+margin-bottom:8px;
+}
+
+/* TITLE */
+
+.timeline-content h3{
+margin-bottom:8px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.timeline::after{
+left:10px;
+}
+
+.timeline-item{
+width:100%;
+padding-left:40px;
+padding-right:20px;
+}
+
+.timeline-item:nth-child(odd),
+.timeline-item:nth-child(even){
+left:0;
+text-align:left;
+}
+
+.timeline-dot{
+left:2px;
+}
+
+}
+
+/* EVENT GALLERY */
+
+.event-gallery{
+padding:80px 10%;
+background:#f5f7fa;
+text-align:center;
+}
+
+.event-gallery h2{
+font-size:40px;
+margin-bottom:40px;
+color:#0077cc;
+}
+
+/* GRID */
+
+.gallery-layout{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+grid-auto-rows:250px;
+gap:20px;
+}
+
+/* IMAGE */
+
+.gallery-item{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+cursor:pointer;
+}
+
+.gallery-item:hover{
+transform:scale(1.05);
+}
+
+/* SMALL BOX */
+
+.small{
+grid-column:span 1;
+}
+
+/* BIG BOX */
+
+.wide{
+grid-column:span 1.5;
+}
+
+/* CLUBS SECTION */
+
+.clubs-section{
+padding:80px 10%;
+background:#f4f7fb;
+text-align:center;
+}
+
+.clubs-section h2{
+font-size:40px;
+margin-bottom:50px;
+color:#0077cc;
+}
+
+/* GRID */
+
+.clubs-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* CARD */
+
+.club-card{
+background:white;
+border-radius:10px;
+padding:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.club-card:hover{
+transform:translateY(-6px);
+}
+
+/* IMAGE */
+
+.club-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+/* TEXT */
+
+.club-card h3{
+color:#0077cc;
+margin-bottom:10px;
+}
+
+.club-desc{
+font-size:14px;
+color:#555;
+margin-bottom:15px;
+}
+
+/* COMMITTEE */
+
+.club-committee{
+text-align:left;
+border-top:1px solid #eee;
+padding-top:10px;
+}
+
+.club-committee h4{
+margin-bottom:5px;
+color:#333;
+}

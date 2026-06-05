@@ -1,0 +1,450 @@
+/* ---------------- BODY FIX ---------------- */
+body{
+    margin-top: 0px;
+    height: 0;
+    display: unset;
+}
+/* Global Page Styles */
+.events-page {
+  width: 100%;
+  background: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  color: #1e293b;
+  line-height: 1.5;
+}
+/* ---------------- SECTION ---------------- */
+
+.section{
+  width:100%;
+  padding:30px 5%;
+  box-sizing:border-box;
+}
+
+/* ---------------- SECTION HEADINGS ---------------- */
+
+.section h2{
+  font-size:28px;
+  color:#1e3a8a;
+  font-weight:700;
+  margin-bottom:20px;
+  position:relative;
+}
+
+.section h2::after{
+  content:"";
+  position:absolute;
+  width:60px;
+  height:3px;
+  background:#fbbf24;
+  left:0;
+  bottom:-8px;
+  border-radius:2px;
+}
+
+/* ---------------- HEADER ---------------- */
+
+.events-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 5%;
+  border-bottom:1px solid #e5e7eb;
+  background:white;
+}
+
+.events-header h1{
+  font-size:32px;
+  font-weight:700;
+  color:#1e3a8a;
+}
+
+/* ---------------- MANAGE BUTTON ---------------- */
+
+.manage-btn{
+  background:#1e3a8a;
+  color:white;
+  padding:8px 16px;
+  border:none;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.manage-btn:hover{
+  background:#162c6a;
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ---------------- FEATURED EVENT ---------------- */
+
+.featured-card{
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  color:white;
+  padding:25px;
+  border-radius:14px;
+  transition:0.3s;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+
+  max-width:1200px;   /* limit width */
+  margin:20px auto;  /* center horizontally */
+}
+
+.featured-card:hover{
+  transform:scale(1.02);
+}
+
+.featured-card button{
+  margin-top:10px;
+  background:#fbbf24;
+  border:none;
+  padding:8px 16px;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.featured-card button:hover{
+  background:#eab308;
+}
+
+/* ---------------- CATEGORY ---------------- */
+
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:12px;
+}
+
+.category-card{
+  background:white;
+  border:2px solid #1e3a8a;
+  color:#1e3a8a;
+  text-align:center;
+  padding:10px 0;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.category-card:hover{
+  background:#1e3a8a;
+  color:white;
+  transform:translateY(-3px);
+}
+
+/* ---------------- EVENTS GRID ---------------- */
+
+.events-grid{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+
+}
+
+/* ---------------- EVENT CARD ---------------- */
+
+.event-card{
+  background:white;
+  padding:18px;
+  border-radius:12px;
+  border:1px solid #e5e7eb;
+  position:relative;
+  transition:0.3s;
+  margin: 10px;
+}
+
+.event-card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background:#fbbf24;
+  border-radius:12px 12px 0 0;
+}
+
+.event-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.12);
+}
+
+.event-card h3{
+  margin-bottom:8px;
+}
+
+.date{
+  color:#1e3a8a;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.register-btn{
+  margin-top:10px;
+  background:#fbbf24;
+  padding:6px 14px;
+  border:none;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.register-btn:hover{
+  background:#eab308;
+  transform:scale(1.05);
+}
+
+/* ---------------- VOTE SECTION ---------------- */
+
+.vote-section{
+  margin-top:15px;
+  padding-top:12px;
+  border-top:1px solid #eee;
+  text-align:center;
+}
+
+.vote-section h4{
+  margin-bottom:10px;
+  color:#333;
+}
+
+/* ---------------- VOTE BARS ---------------- */
+
+.vote-bars{
+  margin-top:10px;
+}
+
+.vote-bar{
+  margin-bottom:10px;
+  text-align:left;
+}
+
+.vote-bar span{
+  font-size:13px;
+  font-weight:600;
+}
+
+.bar-bg{
+  width:100%;
+  height:10px;
+  background:#e5e7eb;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:4px;
+}
+
+.bar-fill{
+  height:100%;
+  transition:width 0.5s ease;
+}
+
+.bar-fill.guest{
+  background:linear-gradient(90deg,#22c55e,#4ade80);
+}
+
+.bar-fill.judge{
+  background:linear-gradient(90deg,#f97316,#fb923c);
+}
+
+/* ---------------- VOTE BUTTON ---------------- */
+
+.vote-btn{
+  background:#6c5ce7;
+  color:white;
+  border:none;
+  padding:7px 16px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.25s;
+}
+
+.vote-btn:hover{
+  background:#5a4bc7;
+}
+
+/* ---------------- ANNOUNCEMENTS ---------------- */
+
+.announcements ul{
+  list-style:none;
+  padding:0;
+}
+
+.announcements li{
+  background:#f1f5f9;
+  padding:10px 14px;
+  margin-bottom:6px;
+  border-left:4px solid #1e3a8a;
+  border-radius:6px;
+  transition:0.2s;
+}
+
+.announcements li:hover{
+  background:#e0e7ff;
+}
+
+/* ---------------- MODAL ---------------- */
+
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1000;
+}
+
+/* modal animation */
+
+@keyframes popup{
+  from{
+    transform:scale(0.9);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+.modal-content{
+  background:white;
+  padding:24px;
+  border-radius:12px;
+  width:90%;
+  max-width:420px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  text-align:center;
+  animation:popup 0.25s ease;
+}
+
+.vote-options{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  margin:20px 0;
+  text-align:left;
+}
+
+.vote-options label{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:1rem;
+  cursor:pointer;
+}
+
+.modal-buttons{
+  display:flex;
+  gap:16px;
+  justify-content:center;
+  margin-top:24px;
+}
+
+.submit-vote-btn{
+  background:#00b894;
+  color:white;
+  border:none;
+  padding:10px 22px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.cancel-btn{
+  background:#dfe6e9;
+  border:none;
+  padding:10px 22px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* Smaller Vote Bars Width */
+
+.vote-bars{
+  margin-top:6px;
+  width:70%;          /* reduce width */
+  max-width:180px;    /* limit max size */
+}
+
+.vote-bar{
+  margin-bottom:6px;
+}
+
+.vote-bar span{
+  font-size:12px;
+  font-weight:600;
+}
+
+.bar-bg{
+  width:100%;
+  height:6px;
+  background:#e5e7eb;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:2px;
+}
+
+.bar-fill{
+  height:100%;
+  transition:width 0.4s ease;
+}
+
+.bar-fill.guest{
+  background:#22c55e;
+}
+
+.bar-fill.judge{
+  background:#f97316;
+}
+button{
+    padding: 20px;
+    color: white;
+     background-color: #1e3a8a;
+     border-radius: 10px;
+}
+.mk{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.aa{
+  border:2px solid #e5e7eb;
+  padding:10px 14px;
+  border-radius:8px;
+  margin-top:10px;
+  margin-bottom: 10px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:15px;
+  transition:all 0.25s ease;
+}
+
+.aa:hover{
+  background:#f8fafc;
+}
+
+/* Selected option */
+
+.aa.selected{
+  border-color:#00b894;
+  background:#ecfdf5;
+  color:#00b894;
+  font-weight:600;
+}
+.up{
+    text-align: center;
+    font-size: 30px;
+    text-decoration: underline solid blue;
+}
